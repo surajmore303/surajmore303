@@ -196,29 +196,7 @@
   <img src="assets/svg/divider-line.svg" width="100%" />
 </div>
 
-<!-- TROPHIES -->
-<h2 align="center">🏆 Developer Trophies</h2>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=surajmore303&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&v=1" alt="Trophies" />
-</p>
-
-<div align="center">
-  <img src="assets/svg/divider-wave.svg" width="100%" />
-</div>
-
-<!-- ADVANCED ANALYTICS -->
-<h2 align="center">📈 Engineering Metrics & Activity</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_Commits_This_Year-500%2B-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8&border=38BDF8" />
-  <img src="https://img.shields.io/badge/Current_Streak-Active-0B1120?style=for-the-badge&logo=git&logoColor=8B5CF6&border=8B5CF6" />
-  <img src="https://img.shields.io/badge/Top_Languages-TS_%7C_JS_%7C_Python-0B1120?style=for-the-badge&logo=codeigniter&logoColor=22D3EE&border=22D3EE" />
-</p>
-
-<!-- Metrics Plugin Placeholders (Requires METRICS_TOKEN) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/surajmore303/surajmore303/main/github-metrics.svg" onerror="this.style.display='none'" width="100%" />
-</p>
+ 
 
 <h3 align="center">🐍 Contribution Ecosystem</h3>
 <p align="center">
